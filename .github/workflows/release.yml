@@ -1,0 +1,39 @@
+# Builds the Windows installer on GitHub's own computers, from the code in this
+# repository, so anyone can check where ZotBridge-Setup.exe comes from.
+# Runs when a release is published on GitHub, or by hand from the Actions tab.
+name: Release
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: Install NSIS (installer builder)
+        run: choco install nsis -y --no-progress
+      - name: Build ZotBridge.exe and the installer
+        run: npm run build:exe
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ZotBridge-Windows
+          path: |
+            dist/ZotBridge-Setup-*.exe
+            dist/ZotBridge-Setup-*.exe.sha256
+      - name: Attach to the release
+        if: github.event_name == 'release'
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/ZotBridge-Setup-*.exe
+            dist/ZotBridge-Setup-*.exe.sha256

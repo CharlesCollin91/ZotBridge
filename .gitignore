@@ -1,0 +1,11 @@
+node_modules/
+.wrangler/
+.dev.vars
+zotbridge-data/
+local/zotbridge-data/
+dist/
+zzold/
+version_map.txt
+logs/
+*.log
+release/

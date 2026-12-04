@@ -1,0 +1,27 @@
+{
+  "name": "zotbridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free WebDAV bridge for Zotero file sync, on Cloudflare Workers or your own computer.",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.node.json",
+    "build:local": "esbuild src/node.ts --bundle --platform=node --format=esm --target=node20 --outfile=local/zotbridge-local.mjs --log-level=warning",
+    "local": "node local/zotbridge-local.mjs",
+    "build:exe": "node installer/build-exe.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261202.1",
+    "@types/node": "^22.20.7",
+    "@yao-pkg/pkg": "^6.26.2",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.171.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
