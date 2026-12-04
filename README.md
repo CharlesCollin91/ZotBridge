@@ -17,7 +17,7 @@
 - Guides you in 6 steps, with a safety check you tick before anything changes, so no PDF is left behind.
 - Works with Zotero on Windows, macOS and Linux, and with the Zotero apps for iPad, iPhone and Android.
 
-**Requirements** : Windows 10 or 11, Zotero 7 or later, a free zotero.org account. From the source code: [Node.js](https://nodejs.org) 20 or later (also on macOS and Linux). Optional: [Tailscale](https://tailscale.com) (free) to sync away from home. <br>
+**Requirements** : Windows 10 or 11, Zotero 7 or later, a free zotero.org account. <br>
 **Actual Version** : 1.0 <br>
 **License** : [GPL-3.0-or-later](LICENSE). You can use, study, modify and share it; modified versions stay under the same license.
 
