@@ -36,6 +36,7 @@ Zotero (desktop, iOS, Android)
 | `src/ui/setup.ts` | Server-rendered pages: the 6 gated steps (with the safety check) and the Status page. |
 | `src/version.ts` | The version shown on the Status page. |
 | `src/support.ts` | The "Buy me a coffee" link shown at the end of the setup (empty: hidden). |
+| `local/zotbridge.ico`, `local/zotbridge.svg` | The ZotBridge icon (tray, installer, README). |
 | `local/ZotBridge-tray.ps1` | Windows: runs the server without a window, with an icon next to the clock (Status, Open, Run on start, Quit). |
 | `installer/build-exe.mjs` | Builds `ZotBridge.exe` (the server with Node.js inside) and the installer. |
 | `installer/ZotBridge.nsi` | The Windows installer (NSIS): per-user install, Start menu shortcut, uninstaller. |

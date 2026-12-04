@@ -1,4 +1,4 @@
-# ZotBridge
+# <img src="local/zotbridge.svg" alt="" width="44" height="44" align="absmiddle"> ZotBridge
 
 <br>
 
