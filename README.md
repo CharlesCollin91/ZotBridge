@@ -2,7 +2,7 @@
 
 <br>
 
-**The tool** : free file sync for [Zotero](https://www.zotero.org). Keep your PDFs on your own computer or in a free cloud, and open them in Zotero on every computer, tablet and phone, without paying for Zotero Storage.
+**The tool** : free file sync for [Zotero](https://www.zotero.org). Keep your PDFs on your own computer or in a free cloud, and open them in Zotero on every computer, tablet and phone.
 
 <br>
 <!-- Header images: the setup steps and the Status page, side by side. -->
