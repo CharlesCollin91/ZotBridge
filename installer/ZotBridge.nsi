@@ -18,7 +18,7 @@ Unicode true
 !define STOP_CMD `powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "Get-CimInstance Win32_Process | Where-Object { $$_.CommandLine -like '*ZotBridge-tray.ps1*' -or $$_.Name -eq 'ZotBridge.exe' } | ForEach-Object { Stop-Process -Id $$_.ProcessId -Force -ErrorAction SilentlyContinue }"`
 
 Name "${APP} ${LABEL}"
-OutFile "..\dist\ZotBridge-Setup-${LABEL}.exe"
+OutFile "..\dist\ZotBridge-Setup.exe"
 InstallDir "$LOCALAPPDATA\Programs\ZotBridge"
 RequestExecutionLevel user
 SetCompressor /SOLID lzma

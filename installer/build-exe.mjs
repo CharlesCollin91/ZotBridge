@@ -1,5 +1,5 @@
 // Builds the Windows program: dist/ZotBridge.exe (the server with Node.js inside),
-// then, if NSIS is installed, the installer dist/ZotBridge-Setup-<version>.exe.
+// then, if NSIS is installed, the installer dist/ZotBridge-Setup.exe.
 //   npm run build:exe
 import { build } from "esbuild";
 import { exec } from "@yao-pkg/pkg";
@@ -41,7 +41,7 @@ try {
 }
 
 // 4. Fingerprint, so anyone can check the download is the one built here.
-const setup = `ZotBridge-Setup-${label}.exe`;
+const setup = "ZotBridge-Setup.exe"; // same name for every version: the download link never changes
 const hash = createHash("sha256").update(readFileSync(`${root}/dist/${setup}`)).digest("hex");
 writeFileSync(`${root}/dist/${setup}.sha256`, `${hash}  ${setup}\n`);
 console.log(`dist/${setup}\nSHA-256 ${hash}`);

@@ -4,6 +4,8 @@
 
 **The tool** : free file sync for [Zotero](https://www.zotero.org). Keep your PDFs on your own computer or in a free cloud, and open them in Zotero on every computer, tablet and phone.
 
+<p align="center"><a href="https://github.com/CharlesCollin91/ZotBridge/releases/latest/download/ZotBridge-Setup.exe"><img alt="Download ZotBridge for Windows" src="https://img.shields.io/badge/Download-ZotBridge_for_Windows-1E46C7?style=for-the-badge&logo=windows&logoColor=white" height="44"></a><br><sub>Version 1.0 · Windows 10 and 11 · free · <a href="../../releases/latest">all downloads</a></sub></p>
+
 <br>
 <!-- Header images: the setup steps and the Status page, side by side. -->
 
@@ -36,7 +38,7 @@ With Koofr, InfiniCLOUD or your own WebDAV server, Zotero connects to it directl
 ## Install
 
 **Easy (Windows)**
-1. Download `ZotBridge-Setup-1.0.exe` from [Releases](../../releases).
+1. Download [ZotBridge-Setup.exe](https://github.com/CharlesCollin91/ZotBridge/releases/latest/download/ZotBridge-Setup.exe) (or from [Releases](../../releases)).
 2. Double-click it. It installs for you only, without administrator rights. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway** (the installer is not code-signed yet).
 3. ZotBridge opens its setup page in your browser and puts its icon next to the clock.
 

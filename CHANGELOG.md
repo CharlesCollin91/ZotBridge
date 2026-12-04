@@ -4,7 +4,7 @@
 
 First public release.
 
-- Windows installer (`ZotBridge-Setup-1.0.exe`), built by GitHub from this code, with its SHA-256 fingerprint.
+- Windows installer (`ZotBridge-Setup.exe`), built by GitHub from this code, with its SHA-256 fingerprint.
 - WebDAV server for Zotero attachment files, tested with Zotero desktop and the iOS app.
 - Storage: a folder on this computer (home Wi-Fi, or anywhere with Tailscale); guides for Koofr, InfiniCLOUD and any WebDAV server.
 - Setup in 6 steps with a safety check, a progress bar, and Learn more, Advantages, Limits and setup time for each option.
