@@ -49,16 +49,6 @@ The installer is built by GitHub from this code ([Release workflow](.github/work
 2. Download this repository (**Code** › **Download ZIP**) and unzip it.
 3. Windows: double-click `local\Start ZotBridge.cmd`. macOS or Linux: run `node local/zotbridge-local.mjs`. The setup page opens in your browser.
 
-## Interface
-- **Steps** : Choose › Safety check › Folder (or Account) › This computer › Other devices › Finish, with a progress bar. A step opens only when the one before is done.
-- **Options** : grouped as *A. Online*, *B. Local* and *C. Coming soon*. Hover a status to see what it means; select an option to see its setup time, advantages and limits.
-- **Learn more** : how Zotero syncs files, and a comparison of every option.
-- **Safety check** : four steps to tick before switching: check your other devices, download every PDF, back up the Zotero data folder, group libraries.
-- **Zotero settings** : the address, username and password to enter in Zotero, with **Copy**, **Show** and **Change** buttons.
-- **Status** : sync method used, state, folder and free space, space used, last activity, settings for your devices, recent activity with the PDF names.
-- **Keep ZotBridge running** : a switch to start ZotBridge with Windows.
-- **Icon next to the clock** (Windows) : **Status**, **Open ZotBridge**, **Run on start**, **Quit ZotBridge**.
-
 ## How it works
 
 Step-by-step screenshots of the setup are in the [wiki](../../wiki).
