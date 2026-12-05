@@ -3,7 +3,7 @@
 
 **The tool** : A free file sync for [Zotero](https://www.zotero.org). Keep your PDFs on your own computer or in a free cloud, and open them in Zotero on every computer, tablet and phone exactly like [Zotero Storage](https://www.zotero.org/storage) paying feature does.
 <br>
-<p align="center"><a href="https://github.com/CharlesCollin91/ZotBridge/releases/latest/download/ZotBridge-Setup.exe"><img alt="Download ZotBridge for Windows" src="https://img.shields.io/badge/Download-ZotBridge_for_Windows-1E46C7?style=for-the-badge&logo=windows&logoColor=white" height="44"></a><br><sub>Version 1.0 · Windows 10 and 11 · free · <a href="../../releases/latest">all downloads</a></sub></p>
+<p align="center"><a href="https://github.com/CharlesCollin91/ZotBridge/releases/latest/download/ZotBridge-Setup.exe"><img alt="Download ZotBridge for Windows" src="https://img.shields.io/badge/Download-ZotBridge_for_Windows-1E46C7?style=for-the-badge&logo=windows&logoColor=white" height="44"></a> <a href="https://buymeacoffee.com/charlescollin91"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" height="44"></a><br><sub>Version 1.0.1 · Windows 10 and 11 · free · <a href="../../releases/latest">all downloads</a></sub></p>
 
 <br>
 <p><img src="docs/screenshots/header-setup.png" alt="ZotBridge setup: choose where your Zotero files go" width="49.3%"> <img src="docs/screenshots/header-status.png" alt="ZotBridge Status page" width="49.3%"></p>
@@ -17,7 +17,7 @@
 - Works with Zotero on Windows, macOS and Linux, and with the Zotero apps for iPad, iPhone and Android.
 
 **Requirements** : Windows 10 or 11, Zotero 7 or later, a free zotero.org account. <br>
-**Actual Version** : 1.0 <br>
+**Actual Version** : 1.0.1 <br>
 **License** : [GPL-3.0-or-later](LICENSE). You can use, study, modify and share it; modified versions stay under the same license.
 
 ## Which option?

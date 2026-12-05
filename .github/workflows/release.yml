@@ -15,7 +15,13 @@ jobs:
   windows:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      # A plain clone by tag name: actions/checkout fetches by commit id,
+      # which fails on this repository.
+      - name: Get the code
+        shell: bash
+        env:
+          REF: ${{ github.event.release.tag_name || github.ref_name }}
+        run: git clone --depth 1 --branch "$REF" "https://github.com/${{ github.repository }}.git" .
       - uses: actions/setup-node@v4
         with:
           node-version: 22

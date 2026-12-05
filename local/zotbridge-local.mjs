@@ -548,10 +548,10 @@ function getOption(id) {
 }
 
 // src/version.ts
-var VERSION = "1.0";
+var VERSION = "1.0.1";
 
 // src/support.ts
-var SUPPORT_URL = "";
+var SUPPORT_URL = "https://buymeacoffee.com/charlescollin91";
 
 // src/ui/setup.ts
 var STEP_TITLES = ["Choose", "Safety check", "Folder", "This computer", "Other devices", "Finish"];
