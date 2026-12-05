@@ -1,7 +1,7 @@
 # <img src="local/zotbridge.svg" alt="" width="44" height="44" align="absmiddle"> ZotBridge
 
 
-**The tool** : A free file sync for [Zotero](https://www.zotero.org). Keep your PDFs on your own computer or in a free cloud, and open them in Zotero on every computer, tablet and phone.
+**The tool** : A free file sync for [Zotero](https://www.zotero.org). Keep your PDFs on your own computer or in a free cloud, and open them in Zotero on every computer, tablet and phone exactly like Zotero Storage paying feature does.
 <br>
 <p align="center"><a href="https://github.com/CharlesCollin91/ZotBridge/releases/latest/download/ZotBridge-Setup.exe"><img alt="Download ZotBridge for Windows" src="https://img.shields.io/badge/Download-ZotBridge_for_Windows-1E46C7?style=for-the-badge&logo=windows&logoColor=white" height="44"></a><br><sub>Version 1.0 · Windows 10 and 11 · free · <a href="../../releases/latest">all downloads</a></sub></p>
 
