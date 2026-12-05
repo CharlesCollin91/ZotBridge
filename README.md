@@ -51,8 +51,8 @@ The installer is built by GitHub from this code ([Release workflow](.github/work
 3. Windows: double-click `local\Start ZotBridge.cmd`. macOS or Linux: run `node local/zotbridge-local.mjs`. The setup page opens in your browser.
 
 ## How it works
-
-Step-by-step screenshots of the setup are in the [wiki](../../wiki).
+Everything in the app is made so its easy for you to install your method of syncing
+To see the preview of what the app is about, here is Step-by-step screenshots of the setup [wiki](../../wiki).
 
 ## Contributing
 Improvements are welcome. Start with [ARCHITECTURE.md](ARCHITECTURE.md), which explains how the code is organized and where each part lives. Version history: [CHANGELOG.md](CHANGELOG.md).
