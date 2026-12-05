@@ -26,6 +26,14 @@ import worker, { hostStorage } from "./index";
 import { LocalFolderStorage } from "./storage/localfolder";
 import type { Env } from "./config";
 
+import { VERSION } from "./version";
+
+// "ZotBridge.exe --version" (or "node zotbridge-local.mjs --version"): print the version and stop.
+if (process.argv.includes("--version")) {
+  console.log(VERSION);
+  process.exit(0);
+}
+
 if (process.env.ZB_LOG_FILE) {
   // Started in the background (Windows tray): no window to print to.
   const log = createWriteStream(process.env.ZB_LOG_FILE, { flags: "a" });

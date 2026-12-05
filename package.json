@@ -1,6 +1,6 @@
 {
   "name": "zotbridge",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "description": "Free WebDAV bridge for Zotero file sync, on Cloudflare Workers or your own computer.",
   "license": "GPL-3.0-or-later",

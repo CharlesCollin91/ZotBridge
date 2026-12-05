@@ -216,7 +216,7 @@ function page(title: string, body: string): Response {
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <title>${esc(title)}</title><style>${STYLE}</style></head>
-<body>${body}<footer>ZotBridge · free file sync for Zotero · not affiliated with Zotero</footer><script>${SCRIPT}</script></body></html>`;
+<body>${body}<footer>ZotBridge ${VERSION} · free file sync for Zotero · not affiliated with Zotero</footer><script>${SCRIPT}</script></body></html>`;
   return new Response(html, {
     headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Frame-Options": "DENY", "Referrer-Policy": "same-origin" },
   });

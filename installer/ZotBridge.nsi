@@ -14,8 +14,9 @@ Unicode true
 !define UNINST_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\ZotBridge"
 ; Starts the icon next to the clock, without a window.
 !define TRAY_ARGS '-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "$INSTDIR\ZotBridge-tray.ps1"'
-; Stops a running ZotBridge (tray and server), before an update or an uninstall.
-!define STOP_CMD `powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "Get-CimInstance Win32_Process | Where-Object { $$_.CommandLine -like '*ZotBridge-tray.ps1*' -or $$_.Name -eq 'ZotBridge.exe' } | ForEach-Object { Stop-Process -Id $$_.ProcessId -Force -ErrorAction SilentlyContinue }"`
+; Stops every running ZotBridge (icon and server, installed or started from the source code),
+; before an update or an uninstall, so the new version is the one that runs.
+!define STOP_CMD `powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "Get-CimInstance Win32_Process | Where-Object { $$_.ProcessId -ne $$PID -and ($$_.CommandLine -like '*ZotBridge-tray.ps1*' -or $$_.Name -eq 'ZotBridge.exe' -or $$_.CommandLine -like '*zotbridge-local.mjs*') } | ForEach-Object { Stop-Process -Id $$_.ProcessId -Force -ErrorAction SilentlyContinue }"`
 
 Name "${APP} ${LABEL}"
 OutFile "..\dist\ZotBridge-Setup.exe"
@@ -61,6 +62,9 @@ Section "ZotBridge"
   WriteUninstaller "$INSTDIR\Uninstall ZotBridge.exe"
 
   CreateShortcut "$SMPROGRAMS\ZotBridge.lnk" "powershell.exe" '${TRAY_ARGS}' "$INSTDIR\zotbridge.ico" 0 SW_SHOWMINIMIZED "" "ZotBridge: free file sync for Zotero"
+  ; "Run on start" was on (maybe for an older copy): make it start this one.
+  IfFileExists "$SMSTARTUP\ZotBridge.lnk" 0 +2
+    CreateShortcut "$SMSTARTUP\ZotBridge.lnk" "powershell.exe" '${TRAY_ARGS} -Background' "$INSTDIR\zotbridge.ico" 0 SW_SHOWMINIMIZED "" "ZotBridge: free file sync for Zotero"
 
   WriteRegStr HKCU "${UNINST_KEY}" "DisplayName" "ZotBridge"
   WriteRegStr HKCU "${UNINST_KEY}" "DisplayVersion" "${VERSION}"

@@ -548,7 +548,7 @@ function getOption(id) {
 }
 
 // src/version.ts
-var VERSION = "1.0.1";
+var VERSION = "1.0.2";
 
 // src/support.ts
 var SUPPORT_URL = "https://buymeacoffee.com/charlescollin91";
@@ -710,7 +710,7 @@ function page(title, body) {
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <title>${escapeXml(title)}</title><style>${STYLE}</style></head>
-<body>${body}<footer>ZotBridge \xB7 free file sync for Zotero \xB7 not affiliated with Zotero</footer><script>${SCRIPT}</script></body></html>`;
+<body>${body}<footer>ZotBridge ${VERSION} \xB7 free file sync for Zotero \xB7 not affiliated with Zotero</footer><script>${SCRIPT}</script></body></html>`;
   return new Response(html, {
     headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Frame-Options": "DENY", "Referrer-Policy": "same-origin" }
   });
@@ -1457,6 +1457,9 @@ var index_default = {
         return response;
       }
       if (url.pathname === "/") return new Response(null, { status: 302, headers: { Location: "/setup" } });
+      if (url.pathname === "/zb/version") {
+        return new Response(JSON.stringify({ name: "ZotBridge", version: VERSION }), { headers: { "Content-Type": "application/json", "Cache-Control": "no-store" } });
+      }
       if (url.pathname === "/setup" || url.pathname.startsWith("/setup/")) {
         return await setup(request, env2, url);
       }
@@ -1905,6 +1908,10 @@ function isMissing(err) {
 }
 
 // src/node.ts
+if (process.argv.includes("--version")) {
+  console.log(VERSION);
+  process.exit(0);
+}
 if (process.env.ZB_LOG_FILE) {
   const log = createWriteStream2(process.env.ZB_LOG_FILE, { flags: "a" });
   const write = (...parts) => log.write(`${(/* @__PURE__ */ new Date()).toISOString()} ${parts.map(String).join(" ")}

@@ -17,6 +17,7 @@ import { WebDavStorage, RemoteError } from "./storage/webdav";
 import type { Storage } from "./storage/types";
 import { recordActivity, recentActivity, rememberName } from "./activity";
 import { attachmentName } from "./zipname";
+import { VERSION } from "./version";
 
 const DAV_PREFIX = "/dav";
 
@@ -67,6 +68,10 @@ export default {
         return response;
       }
       if (url.pathname === "/") return new Response(null, { status: 302, headers: { Location: "/setup" } });
+      // Which ZotBridge answers here: lets a newly installed version find an older one still running.
+      if (url.pathname === "/zb/version") {
+        return new Response(JSON.stringify({ name: "ZotBridge", version: VERSION }), { headers: { "Content-Type": "application/json", "Cache-Control": "no-store" } });
+      }
       if (url.pathname === "/setup" || url.pathname.startsWith("/setup/")) {
         return await setup(request, env, url);
       }

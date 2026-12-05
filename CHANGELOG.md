@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.0.2 — 2026-12-05
+
+### Improvements
+- The version is shown at the bottom of every ZotBridge page, and in the icon's tooltip next to the clock.
+- Installing a new version over an older one replaces it cleanly: the installer stops every running ZotBridge first, including a copy started from the source code.
+- If another ZotBridge is already running when you start one, ZotBridge says which version it is and offers to replace it.
+- "Run on start" keeps working after an update: it now starts the newly installed version.
+
 ## v1.0.1 — 2026-12-05
 
 ### Improvements
