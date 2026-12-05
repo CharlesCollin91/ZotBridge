@@ -689,7 +689,7 @@ ${tickItem(config, 7, 5, "Final test", "Add a PDF here in Zotero, sync, then ope
 /** "If you enjoy ZotBridge, consider buying me a coffee", when a link is set in src/support.ts. */
 function coffee(): string {
   if (!SUPPORT_URL) return "";
-  return `<div class="info" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span style="font-size:22px" aria-hidden="true">☕</span><span style="flex:1 1 240px">If you enjoy ZotBridge, consider buying me a coffee. It keeps the project free for everyone.</span><a class="btn ghost" href="${esc(SUPPORT_URL)}" target="_blank" rel="noopener">Buy me a coffee</a></div>`;
+  return `<div class="info" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span style="font-size:22px" aria-hidden="true">☕</span><span style="flex:1 1 240px">If you enjoy ZotBridge, consider buying me a coffee. It keeps the project free for everyone.</span><a class="btn" style="background:#FFDD00;color:#111" href="${esc(SUPPORT_URL)}" target="_blank" rel="noopener">☕ Buy me a coffee</a></div>`;
 }
 
 function step6(s: PageState): string {
@@ -803,6 +803,7 @@ ${warnings.map((w) => `<div class="warnbox">${esc(w)}</div>`).join("")}
 <div class="card">${rows.join("")}</div>
 ${settings}
 ${!direct && config.provider ? `<div class="card"><h3>Recent activity</h3><div style="margin-top:10px">${activityBlock(activity)}</div></div>` : ""}
+${coffee()}
 ${host.local ? "" : `<form method="post" action="/setup/logout"><button class="btn ghost" type="submit">Sign out</button></form>`}</main>`,
   );
 }

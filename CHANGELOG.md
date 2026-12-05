@@ -3,7 +3,7 @@
 ## v1.0.1 — 2026-12-05
 
 ### Improvements
-- "Buy me a coffee" link on the project page and at the end of the setup, for those who want to support ZotBridge.
+- "Buy me a coffee" link on the project page, at the end of the setup and on the Status page, for those who want to support ZotBridge.
 
 ### Bug fixes
 - The Windows installer is now built and attached to each release automatically (in v1.0, GitHub could not fetch the code to build it).
