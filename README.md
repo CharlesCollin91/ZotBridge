@@ -11,9 +11,9 @@
 ## What?
 
 **What it does** :
-- Gives Zotero the WebDAV address it needs to sync attachment files, the same way Zotero Storage does.
+- Allow you to have acces to your Zotero Library where ever you are by giving Zotero the WebDAV (free and ledgit) address it needs to sync attachment files, the same way Zotero Storage does.
 - Keeps your files where you choose: a folder on your computer, Koofr (10 GB free), InfiniCLOUD (20 GB free) or your own WebDAV server.
-- Guides you in 6 steps, with a safety check you tick before anything changes, so no PDF is left behind.
+- Guides you in 6 easy steps to set your syncing method, with a safety check, so no PDF is left behind.
 - Works with Zotero on Windows, macOS and Linux, and with the Zotero apps for iPad, iPhone and Android.
 
 **Requirements** : Windows 10 or 11, Zotero 7 or later, a free zotero.org account. <br>
@@ -59,21 +59,18 @@ ZotBridge is an independent project, not affiliated with Zotero or the Corporati
 
 ## What ZotBridge does (DETAILED)
 - Runs a WebDAV server on your computer that Zotero uses for attachment files, like Zotero Storage.
-- Keeps each attachment as a .zip in a folder you choose, on any disk.
-- Lets your tablet, phone and other computers sync on your home Wi-Fi, or anywhere through Tailscale.
+- Keeps each attachment as a .zip in a folder you choose, on any disk, like Sotero Storage.
+- Lets your devices : tablet, phone and other computers sync on your home Wi-Fi, or anywhere through Tailscale.
 - Guides you step by step to use Koofr, InfiniCLOUD or your own WebDAV server directly from Zotero.
 - Makes you tick a safety check before anything changes, so no PDF can be lost.
 - Tests the chosen folder by writing, reading and deleting a test file, and says so.
 - Shows the Zotero settings for each device, with Copy buttons.
-- Makes a short Zotero password (5 characters) that you can change, and blocks a device after 10 wrong passwords.
 - Opens its setup page only on the computer that runs it: no setup password to remember.
 - Shows a Status page: sync method used, state, folder, free disk space, space used, last activity.
 - Lists recent uploads and downloads with the PDF names read from each .zip.
 - Runs in the background on Windows, with an icon next to the clock, and can start with Windows.
 - Restarts its server by itself if it stops, and writes its messages to a log file.
-- Opens your computer's own folder picker to choose the folder.
 - Never deletes a folder, and discards an upload cut short.
-- Explains why OneDrive, Google Drive and Dropbox are not available yet.
 
 ## Bugs and fixes
 - Found a bug or have an idea? Open an [issue](../../issues): say what you did, what you expected and what happened. A screenshot of the Status page helps.
