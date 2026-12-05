@@ -1,9 +1,9 @@
 # <img src="local/zotbridge.svg" alt="" width="44" height="44" align="absmiddle"> ZotBridge
 
 
-**The tool** : Free Zotero Storage paying feature alternative. 
+**The tool** : A free alternative to Zotero Storage, the paid feature of Zotero.
 <br>
-A free file sync for [Zotero](https://www.zotero.org). Keep your PDFs on your own computer or in a free cloud, and open them in Zotero on every computer, tablet and phone exactly like [Zotero Storage](https://www.zotero.org/storage) paying feature does.
+A free file sync for [Zotero](https://www.zotero.org). Keep your PDFs on your own computer or in a free cloud, and open them in Zotero on every computer, tablet and phone, exactly like the paid [Zotero Storage](https://www.zotero.org/storage) feature does.
 <br>
 <p align="center"><a href="https://github.com/CharlesCollin91/ZotBridge/releases/latest/download/ZotBridge-Setup.exe"><img alt="Download ZotBridge for Windows" src="https://img.shields.io/badge/Download-ZotBridge_for_Windows-1E46C7?style=for-the-badge&logo=windows&logoColor=white" height="44"></a> <a href="https://buymeacoffee.com/charlescollin91"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" height="44"></a><br><sub>Version 1.0.1 · Windows 10 and 11 · free · <a href="../../releases/latest">all downloads</a></sub></p>
 
@@ -13,13 +13,13 @@ A free file sync for [Zotero](https://www.zotero.org). Keep your PDFs on your ow
 ## What?
 
 **What it does** :
-- Allow you to have acces to your Zotero Library where ever you are by giving Zotero the WebDAV (free and ledgit) address it needs to sync attachment files, the same way Zotero Storage does.
+- Allows you to access your Zotero library wherever you are, by giving Zotero the WebDAV address (free and legitimate) it needs to sync attachment files, the same way Zotero Storage does.
 - Keeps your files where you choose: a folder on your computer, Koofr (10 GB free), InfiniCLOUD (20 GB free) or your own WebDAV server.
-- Guides you in 6 easy steps to set your syncing method, with a safety check, so no PDF is left behind.
+- Guides you through 6 easy steps to set up your sync method, with a safety check, so no PDF is left behind.
 - Works with Zotero on Windows, macOS and Linux, and with the Zotero apps for iPad, iPhone and Android.
 
 **Requirements** : Windows 10 or 11, Zotero 7 or later, a free zotero.org account. <br>
-**Actual Version** : 1.0.1 <br>
+**Current Version** : 1.0.1 <br>
 **License** : [GPL-3.0-or-later](LICENSE). You can use, study, modify and share it; modified versions stay under the same license.
 
 ## Which option?
@@ -61,8 +61,8 @@ ZotBridge is an independent project, not affiliated with Zotero or the Corporati
 
 ## What ZotBridge does (DETAILED)
 - Runs a WebDAV server on your computer that Zotero uses for attachment files, like Zotero Storage.
-- Keeps each attachment as a .zip in a folder you choose, on any disk, like Sotero Storage.
-- Lets your devices : tablet, phone and other computers sync on your home Wi-Fi, or anywhere through Tailscale.
+- Keeps each attachment as a .zip in a folder you choose, on any disk, like Zotero Storage.
+- Lets your devices (tablet, phone, other computers) sync on your home Wi-Fi, or anywhere through Tailscale.
 - Guides you step by step to use Koofr, InfiniCLOUD or your own WebDAV server directly from Zotero.
 - Makes you tick a safety check before anything changes, so no PDF can be lost.
 - Tests the chosen folder by writing, reading and deleting a test file, and says so.
