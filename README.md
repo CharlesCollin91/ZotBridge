@@ -1,6 +1,6 @@
 # <img src="local/zotbridge.svg" alt="" width="44" height="44" align="absmiddle"> ZotBridge
 
-
+<br>
 **The tool** : A free file sync tool for [Zotero](https://www.zotero.org). Keep your PDFs on your own computer or in a free cloud, and open them in Zotero on all your devices (tablet, phone, laptop, ...) exactly like the paid [Zotero Storage](https://www.zotero.org/storage) feature does.
 <br>
 <br>
