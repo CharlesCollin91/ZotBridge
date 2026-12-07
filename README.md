@@ -10,6 +10,7 @@
 <br>
 <br>
 <p><img src="docs/screenshots/header-setup.png" alt="ZotBridge setup: choose where your Zotero files go" width="49.3%"> <img src="docs/screenshots/header-status.png" alt="ZotBridge Status page" width="49.3%"></p>
+<br>
 
 ## What?
 
