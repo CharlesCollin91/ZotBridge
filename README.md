@@ -7,7 +7,7 @@
 <br>
 <br>
 <p align="center"><a href="https://github.com/CharlesCollin91/ZotBridge/releases/latest/download/ZotBridge-Setup.exe"><img alt="Download ZotBridge for Windows" src="https://img.shields.io/badge/Download-ZotBridge_for_Windows-1E46C7?style=for-the-badge&logo=windows&logoColor=white" height="44"></a> <a href="https://buymeacoffee.com/charlescollin91"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" height="44"></a><br><sub>Version 1.0.2 · Windows 10 and 11 · free · <a href="../../releases/latest">all downloads</a></sub></p>
-
+<br>
 <br>
 <p><img src="docs/screenshots/header-setup.png" alt="ZotBridge setup: choose where your Zotero files go" width="49.3%"> <img src="docs/screenshots/header-status.png" alt="ZotBridge Status page" width="49.3%"></p>
 
